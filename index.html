@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我們搬家了！</title>
+
+  <!-- 10 秒後自動跳轉 -->
+  <meta http-equiv="refresh" content="10;url=https://myshare1234.github.io/society-u1/">
+
+  <style>
+    body {
+      font-family: Arial, "微軟正黑體", sans-serif;
+      background: linear-gradient(135deg, #a8edea, #fed6e3);
+      color: #333;
+      text-align: center;
+      padding: 80px 20px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    h1 {
+      font-size: 2.5em;
+      color: #444;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.2em;
+      margin: 10px 0 30px;
+      line-height: 1.6;
+    }
+
+    a.button {
+      display: inline-block;
+      padding: 12px 30px;
+      background-color: #ff6f61;
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 50px;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    a.button:hover {
+      background-color: #e65b50;
+      transform: translateY(-2px);
+    }
+
+    .countdown {
+      margin-top: 20px;
+      font-size: 1em;
+      opacity: 0.8;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 10px;
+      font-size: 0.9em;
+      opacity: 0.6;
+    }
+  </style>
+
+  <script>
+    // 顯示倒數
+    let seconds = 10;
+    function updateCountdown() {
+      document.getElementById("countdown").textContent = seconds;
+      if (seconds > 0) {
+        seconds--;
+        setTimeout(updateCountdown, 1000);
+      }
+    }
+    window.onload = updateCountdown;
+  </script>
+</head>
+<body>
+  <h1>🚚 我們搬家了！</h1>
+  <p>感謝您的支持，我們的網站已搬移到新家！</p>
+
+  <a href="https://myshare1234.github.io/society-u1/" class="button">前往新網站</a>
+  <p class="countdown">將於 <span id="countdown">10</span> 秒後自動跳轉。</p>
+
+  <footer>© 2025 我的筆記集</footer>
+</body>
+</html>
